@@ -15,4 +15,4 @@ Only `ATfigures/*.ps` was imported. The archive's `.DS_Store`, `__MACOSX/`, and 
 
 Hatcher's source page says this set excludes commutative diagrams and some similar diagrams. No additional diagram filtering was applied here.
 
-These programs are the source record for the pictures. Matching each filename to the book's printed page, semantic construction, and editorial inventory ID remains separate work. Copyright remains with the original author; preserving the files here does not relicense them.
+These programs are the source record for the pictures. The [Chapter 0 inventory](../algebraic-topology-ch0.md) links each of its 18 programs to printed pages and editorial IDs. Other chapters remain open. Copyright remains with the original author; preserving the files here does not relicense them.

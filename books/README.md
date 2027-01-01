@@ -46,8 +46,15 @@ Follow the author's actual download links on that page; no guessed filenames are
 
 ## Figure inventory
 
-[Read the initial figure inventory](figures/README.md): 60 entries across the six works, with printed page locations, descriptions, and separate kinds for geometric pictures, algebraic diagrams, spectral-sequence charts, and tables. Of these, 45 are text-located and 15 are candidates. This is not yet a complete or visually verified census.
+[Read the figure inventory](figures/README.md): **92 active editorial records across the six works**, comprising **52 visually checked, 35 text-located, and 5 candidates**. One rejected candidate is preserved separately and excluded from these totals. The overall census is incomplete.
 
-Hatcher also provides [158 original Algebraic Topology figures in EPS format](https://pi.math.cornell.edu/~hatcher/AT/ATfigs.html), excluding commutative diagrams and similar diagrams. Their exact PostScript source is preserved in [`figures/algebraic-topology/original-eps/`](figures/algebraic-topology/original-eps/), with archive provenance and per-file SHA-256 records. These source filenames have not yet been fully matched to printed pages or editorial inventory IDs.
+Completed first visual sweeps:
 
-Unnumbered illustrations receive editorial identifiers rather than invented Hatcher figure numbers. Unchecked pages and uncertain figure boundaries remain explicit: a page may contain several figures, and a single figure may have several panels.
+- [Point-Set Topology](figures/point-set-topology.md): all 53 PDF pages; 28 active records, including one table; complete page ledger and correction history.
+- [Algebraic Topology, Chapter 0](figures/algebraic-topology-ch0.md): all 20 printed pages in the specified UCR reading copy; 24 records, including inline graph groups and algebraic diagrams; complete chapter ledger.
+
+The inventories separate printed labels from one-based PDF page numbers and identify source-copy limitations. The [rendered page fingerprints](figures/page-observations.tsv) cover these two sweeps. The original PDF byte digests are unknown. Other chapters and works still need visual sweeps.
+
+Hatcher also provides [158 original Algebraic Topology figures in EPS format](https://pi.math.cornell.edu/~hatcher/AT/ATfigs.html), excluding commutative diagrams and similar diagrams. The [preserved programs and their SHA-256 checksums](figures/algebraic-topology/README.md) include 18 files for Chapter 0. The [Chapter 0 table](figures/algebraic-topology-ch0.md) links those files directly to 19 records.
+
+Unnumbered illustrations receive editorial identifiers rather than invented Hatcher figure numbers. Groups, tables, repeated placements, candidates, and rejected records remain distinct; inventory totals are not unique-artwork or component-panel counts.
