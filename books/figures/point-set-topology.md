@@ -8,7 +8,7 @@ Source PT-2026-10-13: Allen Hatcher, *Notes on Introductory Point-Set Topology*,
 
 Every page was visually inspected on 2026-10-13, including the title, exercises, and pages without figure-related text. This first full sweep found **28 active records: 27 illustration groups and one table**. A previously suggested illustration, PT-010, was rejected and retained below. The 28 records occupy 19 pages. Counts describe the editorial groups below, not a count of every component panel or unique mathematical object.
 
-The source URL is mutable. Raw PDF bytes, a source checksum, and byte identity with an earlier or later copy were **not established**. The source label records the observation date, not a publication date or frozen edition. This is an assistant's visual review, not an independent second review or an FP/AICI qualification. No book artwork, screenshots, or PDF pages are redistributed.
+The source URL is mutable. Raw PDF bytes, a source checksum, and byte identity with an earlier or later copy were **not established**. The source label records the observation date, not a publication date or frozen edition. The [page observations](page-observations.tsv) record a second visual check of these 53 pages. No book artwork, screenshots, or PDF pages are redistributed.
 
 ## Confirmed records
 
@@ -117,4 +117,4 @@ All 53 rows have review status **visually checked**. A dash means no in-scope il
 | 52 | 51 | PT-027, PT-028 |
 | 53 | 52 | PT-029 |
 
-Per-chapter active totals are **4, 5, 1, 18**, summing to 28. Source-byte freezing, independent review, and any finer component-panel inventory remain separate work; the page sweep itself is complete for this observed copy.
+Per-chapter active totals are **4, 5, 1, 18**, summing to 28. The original PDF digest and any finer component-panel inventory remain open.

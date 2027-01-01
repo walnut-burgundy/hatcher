@@ -6,7 +6,7 @@
 
 The first full visual sweeps are complete for [Point-Set Topology](point-set-topology.md), all 53 PDF pages, and [Algebraic Topology Chapter 0](algebraic-topology-ch0.md), 20 printed pages in the specified UCR copy. The linked inventories give exact printed/PDF pages, positions, corrections, and complete page ledgers. **The overall six-work census remains incomplete.**
 
-Descriptions are editorial subject labels, not copied captions. IDs such as `AT-001` are this project's identifiers, not figure numbers assigned by Hatcher. No PDFs, page images, or extracted illustrations are redistributed here.
+Descriptions are editorial subject labels, not copied captions. IDs such as `AT-001` are this project's identifiers, not figure numbers assigned by Hatcher. The inventory links the separately preserved EPS programs. It contains no PDF pages or screenshots.
 
 ## Reading the list
 
@@ -15,33 +15,41 @@ Descriptions are editorial subject labels, not copied captions. IDs such as `AT-
 - **Candidate:** the passage suggests an image, but a separate supplied illustration still needs confirmation. Do not count candidates as confirmed figures.
 - **Rejected:** visual review found no supplied illustration at the proposed location. Preserve the ID and correction history but exclude the record from active counts.
 
-Pages in the inherited tables below are **printed pages**, not PDF viewer indices. A range is a search window, not a claim that a figure spans those pages. Exact PDF offsets are established only in the two visually checked inventories. Their source labels record observation dates, not frozen editions; no source-byte checksums or cross-copy byte identity have been established.
+Pages in the inherited tables below are **printed pages**, not PDF viewer indices. A range is a search window, not a claim that a figure spans those pages. Exact PDF offsets are established only in the two visually checked inventories. Their source labels record observation dates, not frozen editions; no PDF-byte checksums or cross-copy byte identity have been established.
 
 An unlisted page outside the completed ledgers has not been certified figure-free. Exercises asking the reader to draw something are not, by themselves, evidence of a supplied illustration. Inline graph pictures and algebraic diagrams are within scope, but ordinary formulas and isolated mathematical symbols are not counted as figures.
+
+## Page checks
+
+[Page observations](page-observations.tsv) lists the second visual pass of 2026-12-31, including pages with no inventory entry. Join a row to its linked inventory by source, one-based PDF page and printed label. Check the subject and position in the inventory before transferring a record to another copy. A different cover can move every PDF index without changing a single printed label.
+
+Each SHA-256 covers the page image bytes returned during review, before resizing (PNG for Point-Set PDF page 40, JPEG for the others). A change in rendering or encoding can change it. These fingerprints cannot identify the raw PDF edition. A new edition or page mismatch calls for a fresh visual check. The original PDF links and observed page counts appear in each inventory.
 
 ## Original Algebraic Topology figure files
 
 Hatcher's [original-figure page](https://pi.math.cornell.edu/~hatcher/AT/ATfigs.html) links an [EPS archive](https://pi.math.cornell.edu/~hatcher/AT/ATfigures.zip) and states that it contains **158 figures**, excluding commutative diagrams and similar diagrams.
 
-That is the author's archive count, not the number inventoried here. The archive's individual filenames have not yet been enumerated or matched to book pages. The archive and page inventory must be reconciled; adding 158 to the row count would double-count overlapping material. The page inventory additionally includes tables, algebraic diagrams, and repeated placements.
+All 158 author-supplied figure programs are preserved byte-for-byte in [`algebraic-topology/original-eps/`](algebraic-topology/original-eps/). The original filenames end in `.ps`, but every file declares itself as EPSF-3.0. [Archive provenance](algebraic-topology/README.md) records the source URL and archive digest; [`SHA256SUMS`](algebraic-topology/SHA256SUMS) records each exact file. macOS packaging metadata was not imported.
+
+The [Chapter 0 table](algebraic-topology-ch0.md) links 19 records to 18 rendered EPS programs. The Möbius band and the punctured disks share a file. Two inline graph placements have no match in this subset. Three algebraic diagrams remain in the inventory for reference. Count each inventory entry once, regardless of how its artwork was packaged.
 
 ## Coverage
 
 | Work | Active entries | Visually checked | Text-located | Candidates | Coverage and next unchecked material |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Algebraic Topology | 24 | 24 | 0 | 0 | Chapter 0, printed 1–20, swept in UCR copy; rest of book, current-author-copy comparison, expanded appendix, and EPS matching remain |
+| Algebraic Topology | 24 | 24 | 0 | 0 | Chapter 0, printed 1–20, swept in UCR copy; rest of book, current-author-copy comparison, expanded appendix, and later EPS matches remain |
 | Vector Bundles and K-Theory | 2 | 0 | 0 | 2 | Candidates at printed 4–5; full visual sweep remains |
 | Spectral Sequences, current Chapter 5 | 9 | 0 | 9 | 0 | Text locations 520–528; remaining sections and older installments remain |
 | Topology of Numbers | 20 | 0 | 18 | 2 | Text locations 2–32; remaining Chapter 1, Chapters 2–8, end tables, and visual sweep remain |
 | Notes on Basic 3-Manifold Topology | 9 | 0 | 8 | 1 | Text locations 3–9; remaining notes and visual sweep remain |
-| Notes on Introductory Point-Set Topology | 28 | 28 | 0 | 0 | All 53 PDF pages swept; one rejected candidate retained separately; source-byte freezing and independent review remain |
+| Notes on Introductory Point-Set Topology | 28 | 28 | 0 | 0 | All 53 PDF pages swept; one rejected candidate retained separately; original PDF digest still missing |
 | **Total** | **92** | **52** | **35** | **5** | **73 PDF pages visually reviewed across two specified sources; not a complete census of all works.** |
 
 The older spectral-sequence Chapters 1–3 have catalog links but no inventory entries yet. The expanded Algebraic Topology appendix and alternative editions need separate version records. Source filenames are not immutable version identifiers. Companion-author inventories are outside these Hatcher-only totals.
 
 ## Algebraic Topology
 
-[Read the 24-record Chapter 0 inventory and 20-page ledger](algebraic-topology-ch0.md). It preserves AT-001–AT-009, confirms both old candidates, classifies AT-005 as an inline graph group, and adds AT-010–AT-024. Algebraic diagrams are listed, not omitted because they are outside the EPS archive.
+[Read the 24-record Chapter 0 inventory and 20-page ledger](algebraic-topology-ch0.md). It preserves AT-001–AT-009, confirms both old candidates, classifies AT-005 as an inline graph group, and adds AT-010–AT-024. The EPS comparison excludes commutative diagrams.
 
 ## Vector Bundles and K-Theory
 
@@ -121,4 +129,4 @@ For every remaining source version, enumerate all PDF pages and keep printed lab
 
 Obtain source-byte checksums before claiming immutable version pinning. Reconcile alternative editions and the EPS archive separately. A complete page sweep is not a unique-artwork count, a mathematical correctness proof, an independent acceptance receipt, or completion of another work's inventory.
 
-This continuation added 33 records and rejected one old candidate: **60 + 33 − 1 = 92 active records**. It does not claim FP admission, dispatch, independent AICI qualification, merge, or release.
+This continuation added 33 records and rejected one old candidate: **60 + 33 − 1 = 92 active records**.
